@@ -1,0 +1,47 @@
+class Utils{
+  Utils._();
+
+  static const String deliveryAddress = "Delivery Address";
+  static const String thornridgeCalifornia = "2118 Thornridge California ∨";
+  static const String search = "search";
+  static const String serviceProvider = "Service Provider";
+  static const String allCategories = "All Categories";
+  static const String bestServices = "Best Services";
+  static const String seeAll = "See All";
+  static const String add = "Add";
+  static const String carpenter = "Carpenter";
+  static const String cleaner = "Cleaner";
+  static const String painter = "Painter";
+  static const String electrician = "Electrician";
+  static const String beauty = "Beauty";
+  static const String acRepair = "AC Repair";
+  static const String plumber = "Plumber";
+  static const String mensSalon = "men's Salon";
+  static const String kitchen130rev = "130 Reviews";
+  static const String livingRoom130rev = "240 Reviews";
+  static const String windows100rev = "100 Reviews";
+  static const String ac130rev = "175 Reviews";
+  static const String kitchenTitle = "Complete Kitchen Cleaning";
+  static const String livingRoomTitle = "Living Room Cleaning";
+  static const String windowsCleaning = "Windows Cleaning";
+  static const String acCleaning = "AC-Cleaning";
+  static const String beforeCostKitchen = "\$180";
+  static const String beforeCostLivingRoom = "\$250";
+  static const String beforeCostWindowCleaning = "\$100";
+  static const String beforeCostAcCleaning = "\$70";
+  static const String afterCostKitchen = "\$150";
+  static const String afterCostLivingRoom = "\$200";
+  static const String afterCostWindowCleaning = "\$80";
+  static const String afterCostAcCleaning = "\$50";
+  static const String kitchenProvider = "Mark Willions";
+  static const String livingRoomProvider = "Ronald Mark";
+  static const String windowProvider = "Jackson Marly";
+  static const String acProvider = "James David";
+  static const String services20 = "20 Services";
+  static const String services14 = "14 Services";
+  static const String services8 = "8 Services";
+  static const String services15 = "15 Services";
+  static const String services10 = "10 Services";
+  static const String services25 = "25 Services";
+  static const String services5 = "5 Services";
+}
